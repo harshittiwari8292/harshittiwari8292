@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Harshit Tiwari">
+</p>
+
+---
 # Hey, I'm Harshit Tiwari!
 
 🎓 Integrated MCA Student | Aspiring Developer
