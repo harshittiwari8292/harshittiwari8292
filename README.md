@@ -53,7 +53,9 @@ Currently working on Note Vault AI, a personal project that I'm developing and l
   <a href="mailto:harshittiwari112211@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+
 </p>📧 Email: harshittiwari112211@gmail.com
+
 
 <p align="center">
   <i>"Learning today, building tomorrow."</i> 🚀
